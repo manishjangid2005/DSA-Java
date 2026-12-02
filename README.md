@@ -1,3 +1,27 @@
+# Data structures and algorithms in Java
+
+A collection of small Java programs for placement preparation. Each example below links to the method and its runnable `main`.
+
+| Example | Approach | Worst-case time | Extra space |
+| --- | --- | --- | --- |
+| [Best time to buy and sell a stock](Array/basic75.java) | Track the lowest price so far and the best profit | O(n) | O(1) |
+| [Selection sort](Sorting/basic77.java) | Select the smallest remaining value for each position | O(n²) | O(1) |
+| [First occurrence in an array](Recursion/basic141.java) | Check one index per recursive call | O(n) | O(n) call stack |
+| [Insert at the head of a linked list](Linked%20List/insertAtBeg.java) | Point the new node at the current head | O(1) | O(1) |
+
+Run the stock example from the repository root with a JDK installed:
+
+```sh
+cd Array
+javac basic75.java
+java basic75
+```
+
+For the example prices `[7, 1, 5, 3, 6, 4]`, the maximum profit is `5`.
+
+<details>
+<summary>Java language and data structure study notes</summary>
+
 # =============================================================================
 #                          Java Programming: From Basics to Advanced
 #                         Including Data Structures and Algorithms (DSA)
@@ -354,3 +378,5 @@ int[] mergeArr = {38, 27, 43, 3, 9, 82, 10};
 mergeSort(mergeArr, 0, mergeArr.length - 1);
 System.out.print("Sorted array using Merge Sort: ");
 System.out.println(Arrays.toString(mergeArr));
+
+</details>
